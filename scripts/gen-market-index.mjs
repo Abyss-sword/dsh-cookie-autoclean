@@ -16,11 +16,6 @@ const commit = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: root, encoding:
 const version = JSON.parse(read('package.json').toString('utf8')).version
 const icon = `data:image/svg+xml;base64,${read('icon.svg').toString('base64')}`
 const publishTimestamp = Math.floor(Date.now() / 1000)
-// This index is the account-level marketplace: other plugins' entries are
-// maintained by hand, so regeneration must carry them over untouched.
-const indexPath = path.join(root, 'market', 'index.json')
-const existing = fs.existsSync(indexPath) ? JSON.parse(fs.readFileSync(indexPath, 'utf8')) : { plugins: [] }
-const foreign = (existing.plugins ?? []).filter((plugin) => plugin.name !== 'dsh-cookie-autoclean')
 
 const index = {
   format: 1,
@@ -64,10 +59,9 @@ const index = {
         },
       ],
     },
-    ...foreign,
   ],
 }
 
 fs.mkdirSync(path.join(root, 'market'), { recursive: true })
-fs.writeFileSync(indexPath, JSON.stringify(index, null, 2) + '\n')
-console.log(JSON.stringify({ file: 'market/index.json', commit, plugins: index.plugins.length, iconSourceBytes: read('icon.svg').length }))
+fs.writeFileSync(path.join(root, 'market', 'index.json'), JSON.stringify(index, null, 2) + '\n')
+console.log(JSON.stringify({ file: 'market/index.json', commit, iconSourceBytes: read('icon.svg').length }))

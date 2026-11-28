@@ -66,53 +66,6 @@
           }
         }
       ]
-    },
-    {
-      "name": "dsh-poweroff-when-idle",
-      "title": {
-        "en": "Power off when idle",
-        "zh-cn": "空闲后自动关机",
-        "ja": "アイドル時に電源オフ",
-        "ko": "유휴 시 자동 종료"
-      },
-      "description": {
-        "en": "Arms a Windows shutdown for the moment every DSH session goes idle. Nothing is armed by default; /poweroff arms it and /poweroff-cancel aborts it.",
-        "zh-cn": "所有 DSH 会话空闲后自动执行 Windows 关机。默认不武装，/poweroff 武装、/poweroff-cancel 取消。",
-        "ja": "すべての DSH セッションがアイドルになった時点で Windows をシャットダウンします。既定では待機せず、/poweroff で待機、/poweroff-cancel で解除します。",
-        "ko": "모든 DSH 세션이 유휴 상태가 되면 Windows를 종료합니다. 기본값은 대기 없음이며 /poweroff로 대기, /poweroff-cancel로 취소합니다."
-      },
-      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj4KICA8cGF0aAogICAgZD0iTTEyLjc0IDguNzJBMTIgMTIgMCAxIDAgMjMuMjYgOC43MiIKICAgIHN0cm9rZT0iIzNCNzlGMCIKICAgIHN0cm9rZS13aWR0aD0iMy4yIgogICAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIC8+CiAgPHBhdGgKICAgIGQ9Ik0xOCA1LjZWMTUuNiIKICAgIHN0cm9rZT0iIzNCNzlGMCIKICAgIHN0cm9rZS13aWR0aD0iMy4yIgogICAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIC8+Cjwvc3ZnPgo=",
-      "author": "Abyss-sword",
-      "homepage": "https://github.com/Abyss-sword/dsh-poweroff-when-idle#readme",
-      "repository": {
-        "url": "https://github.com/Abyss-sword/dsh-poweroff-when-idle"
-      },
-      "metadata": {
-        "category": "desktop",
-        "keywords": [
-          "dsh",
-          "dsh-plugin",
-          "deepseek-harness",
-          "poweroff",
-          "shutdown",
-          "idle",
-          "windows"
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.0",
-          "publishTimestamp": 1795828657,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/Abyss-sword/dsh-poweroff-when-idle",
-            "commit": "3ae7d389e7606b15e37a255b4e8fb854e1e5df2d"
-          },
-          "engines": {
-            "dsh": "^0.2.3-alpha.2"
-          }
-        }
-      ]
     }
   ]
 }
